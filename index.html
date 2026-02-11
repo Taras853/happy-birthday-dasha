@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест Потужності</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Анімований фон -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Фонова музика -->
+    <audio id="bg-music" loop>
+        <source src="audio/background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Музика привітання -->
+    <audio id="greeting-music">
+        <source src="audio/greeting-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <main>
+        <!-- Стартовий екран -->
+        <div id="start-screen" class="screen active">
+
+            <!-- Картинка над заголовком -->
+            <img src="images/power_bar_resized.png" alt="Шкала потужності" class="header-image" width="400">
+            
+            <h3><b>УВАГА, НЕВИСТАЧАЄ ПОТУЖНОСТІ!!</b></h3>
+            <p>
+                Виникла проблема під час завантаження твого<br>
+                привітання, ти маєш підвищити — <b>ПОТУЖНІСТЬ</b> 🇺🇦
+            </p>
+            <button id="start-btn">ПОЧАТИ НАЛАГОДЖЕННЯ</button>
+        </div>
+
+        <!-- Ігровий екран -->
+        <div id="game-screen" class="screen">
+            <h2>Обери НАЙПОТУЖНІШЕ фото :</h2>
+
+            <div id="power-bar-container">
+                <div id="power-bar"></div>
+            </div>
+
+            <div id="images-container">
+                <!-- картинки зʼявляться тут -->
+            </div>
+        </div>
+
+        <!-- Фінальний екран -->
+        <div id="final-screen" class="screen">
+            <h1>💥 ПОТУЖНІСТЬ ДОСЯГНУТА 💥</h1>
+            <p id="final-text">
+                Даша ти пройшла перевірку!!.<br>
+                Далі — тільки привітання 🎉
+            </p>
+        </div>
+
+        <!-- Екран привітання з конфеті -->
+        <div id="greeting-screen" class="screen">
+            <div class="greeting-container">
+                <h1 class="greeting-title">ВІТАЮ З ДНЕМ НАРОДЖЕННЯ!!!</h1>
+                <p class="greeting-text">20 років це вже дійсно потужно! Я бажаю тобі, щоб в твоєму житті було все надпотужно, щоб попри всі сірі, монотонні чито не такі вже і веселі дні в тобі всеодно була часточка безтурботності та спокою як в бивалі дєньки. А також звісно нехай любов твоїх близьких непокидає тебе, і щастя радості здоровля, чо іще, добра позітіва і Успіхів в усіхї начинаннях! </p>
+            </div>
+            <canvas id="confetti-canvas"></canvas>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
